@@ -12,9 +12,8 @@
 <body class="main-page">
     <header class="modern-header">
         <div class="header-inner">
-
             <div class="header-left">
-                <div class="burger">
+                <div class="burger" id="burger">
                     <span></span>
                     <span></span>
                     <span></span>
@@ -36,7 +35,7 @@
             </div>
         </div>
     </header>
-
+    
     <div class="mobile-menu" id="mobileMenu">
         <button class="close-btn" id="closeBtn">&times;</button>
         <div class="mobile-logo">ВЕБ-РАЗРАБОТКА</div>
@@ -52,10 +51,9 @@
             <div class="mobile-email">morozow.one@yandex.ru</div>
         </div>
     </div>
-
+    
     <main class="hero">
         <div class="hero-inner">
-
             <div class="hero-left">
                 <h1 class="hero-title">
                     Практика <span>веб-разработки</span> и 
@@ -84,46 +82,15 @@
                 <div class="img-wrapper img-1">
                     <img src="assets/images/column-left (1).webp" alt="Веб-разработка" class="phone-img">
                 </div>
-                <div class="img-wrapper img-2">
+                <div class="img-wrapper img-2"> 
                     <img src="assets/images/column-right.webp" alt="Программирование" class="phone-img">
                 </div>
             </div>
         </div>
     </main>
     
-    <section class="about-section">
-        <div class="container">
-            <h2>О нашем проекте</h2>
-            <div class="about-grid">
-                <div class="about-card">
-                    <h3>Технические детали</h3>
-                    <p>Страница построена с использованием семантических тегов HTML5, что улучшает её структуру и доступность.</p>
-                    <img src="assets/images/online-learning.png" alt="Обучение" class="about-image">
-                </div>
-                
-                <div class="about-card">
-                    <h3>Наши цели</h3>
-                    <p>Изучать современные технологии, создавать качественные проекты.</p>
-                    <ul>
-                        <li>HTML5 и семантическая разметка</li>
-                        <li>CSS3 и современные подходы</li>
-                        <li>Адаптивный дизайн</li>
-                    </ul>
-                    <img src="assets/images/graduation-cap.png" alt="Цели" class="about-image">
-                </div>
-                
-                <div class="about-card">
-                    <h3>Планы развития</h3>
-                    <p>Добавить интерактивность, улучшить адаптивность, внедрить современные анимации.</p>
-                    <img src="assets/images/social-media.png" alt="Развитие" class="about-image">
-                </div>
-            </div>
-        </div>
-    </section>
-
     <section class="dev-cycle">
         <div class="dev-inner">
-
             <div class="dev-left">
                 <h2 class="dev-title">Полный цикл разработки</h2>
                 <p class="dev-subtext">Используем проверенные технологии</p>
@@ -139,7 +106,6 @@
                 </div>
             </div>
 
-
             <div class="dev-right">
                 <a href="#">Разработка под iOS →</a>
                 <a href="#">Разработка под Android →</a>
@@ -149,27 +115,29 @@
                 <a href="#">Запуск проекта →</a>
                 <a href="#">IT консалтинг →</a>
             </div>
-
         </div>
     </section>
 
     <section class="industries">
         <div class="industries-inner">
-
             <h2 class="industries-title">
                 Разработано более <span>100</span><br> решений в <span>15</span> различных отраслях
             </h2>
 
             <div class="industries-grid">
-
-            	<div class="ind-item">
-                    <img src="assets/images/healthy.png" alt="Медицина">
-                    Медицина и здоровье
+                <div class="ind-item">
+                    <img src="assets/images/social-media.png" alt="Социальные сети">
+                    Социальные сети
                 </div>
 
                 <div class="ind-item">
-                    <img src="assets/images/food.png" alt="Рестораны">
-                    Рестораны, доставка еды
+                    <img src="assets/images/football.png" alt="Фитнес и спорт">
+                    Фитнес и спорт
+                </div>
+
+                <div class="ind-item">
+                    <img src="assets/images/bank.png" alt="Банки">
+                    Банковская сфера
                 </div>
 
                 <div class="ind-item">
@@ -193,6 +161,16 @@
                 </div>
 
                 <div class="ind-item">
+                    <img src="assets/images/healthy.png" alt="Медицина и здоровье">
+                    Медицина и здоровье
+                </div>
+
+                <div class="ind-item">
+                    <img src="assets/images/food.png" alt="Рестораны">
+                    Рестораны, доставка еды
+                </div>
+
+                <div class="ind-item">
                     <img src="assets/images/marketplace.png" alt="Маркетплейсы">
                     Маркетплейсы
                 </div>
@@ -206,22 +184,7 @@
                     <img src="assets/images/tv.png" alt="ТВ сериалы">
                     ТВ сериалы
                 </div>
-		
-		<div class="ind-item">
-                    <img src="assets/images/social-media.png" alt="Социальные сети">
-                    Социальные сети
-                </div>
 
-                <div class="ind-item">
-                    <img src="assets/images/football.png" alt="Фитнес и спорт">
-                    Фитнес и спорт
-                </div>
-
-                <div class="ind-item">
-                    <img src="assets/images/bank.png" alt="Банки">
-                    Банковская сфера
-                </div>
-		
                 <div class="ind-item">
                     <img src="assets/images/travel.png" alt="Стартапы">
                     Стартапы
@@ -237,8 +200,249 @@
                     Онлайн курсы
                 </div>
             </div>
+        </div>
+    </section>
 
+    <section class="projects">
+        <div class="projects-inner">
+            <div class="projects-header">
+                <h2>Проекты, которыми мы гордимся</h2>
+                <p>Наша компания по разработке программного обеспечения действительно гордится клиентами, с которыми мы работали. Долгосрочное партнерство - это про нас.</p>
+            </div>
 
+            <div class="projects-header"> 
+                <div class="project-tabs">
+                    <button class="tab active">I-teka</button>
+                    <button class="tab">Dauletten</button>
+                    <button class="tab">IKEA</button>
+                    <button class="tab">Auchan</button>
+                    <button class="tab">Moncler</button>
+                    <button class="tab">McDonald's</button>
+                    <button class="tab">Telegram</button>
+                    <a href="#" class="view-btn">Посмотреть еще 100 проектов</a>
+                </div>
+            </div>
+
+            <div class="project-content">
+                <div class="project-info">
+                    <h3>I-teka</h3>
+                    <p>Приложение предназначено для поиска лекарств по наличию в аптеках города. Во время карантина приложение помогло многим людям, именно поэтому оно и ценно.</p>
+                    
+                    <div class="project-tags">
+                        <span class="tag">Бизнес-анализ</span>
+                        <span class="tag">iOS</span>
+                        <span class="tag">Android</span>
+                        <span class="tag">QA</span>
+                        <span class="tag">UI/UX Дизайн</span>
+                    </div>
+                    
+                    <div class="project-meta">
+                        <div class="meta-item">
+                            <img src="assets/images/geo.png" alt="Местоположение">
+                            <span>Казахстан</span>
+                        </div>
+                        <div class="meta-item">
+                            <img src="assets/images/bag.png" alt="Отрасль">
+                            <span>Медицина</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project-stats">
+                        <div class="stat-item">
+                            <h4>400%</h4>
+                            <p>Рост пользователей</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>+ 200 000</h4>
+                            <p>Активных пользователей</p>
+                        </div>
+                    </div>
+                    
+                    <div class="project-stores">
+                        <a href="#"><img src="assets/images/AppStore.png" alt="App Store"></a>
+                        <a href="#"><img src="assets/images/GooglePlay.png" alt="Google Play"></a>
+                    </div>
+                </div>
+                
+                <div class="project-images">
+                    <img src="assets/images/i-teka.png" alt="I-teka App" class="proj-img left">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-block">
+        <div class="cta-inner">
+            <div class="cta-left">
+                <h2>Давайте обсудим ваш проект</h2>
+                <p>и выясним, как создать эффективное приложение, его стоимость и сроки разработки</p>
+            </div>
+            
+            <form class="cta-form">
+                <div class="form-field">
+                    <label for="cta-phone">Номер телефона</label>
+                    <input type="text" id="cta-phone" placeholder="+7 (800) 555-35-35">
+                </div>
+                <div class="form-field">
+                    <label for="cta-name">Имя</label>
+                    <input type="text" id="cta-name" placeholder="Ваше полное имя">
+                </div>
+                <button type="submit" class="cta-btn">Обсудить проект</button>
+            </form>
+        </div>
+    </section>
+
+    <section class="app-stages">
+        <div class="container">
+            <h2 class="section-title">Этапы разработки приложения</h2>
+            
+            <div class="stages-grid">
+                <div class="stage-card">
+                    <div class="stage-card-header">
+                        <img src="assets/images/plan.png" alt="Анализ">
+                        <h3>Анализ</h3>
+                    </div>
+                    <p>Мы пишем техническое задание для разработки, учитывая бизнес-процессы и технологии заказчика и потребности пользователей.</p>
+                </div>
+                
+                <div class="stage-card">
+                    <div class="stage-card-header">
+                        <img src="assets/images/design.png" alt="Дизайн">
+                        <h3>Дизайн</h3>
+                    </div>
+                    <p>Адаптируем корпоративный стиль заказчика к гайдлайнам платформы. Рисуем удобные и понятные интерфейсы.</p>
+                </div>
+                
+                <div class="stage-card">
+                    <div class="stage-card-header">
+                        <img src="assets/images/computer coding.png" alt="Разработка">
+                        <h3>Разработка</h3>
+                    </div>
+                    <p>Создаем расширяемую архитектуру, пишем чистый и стабильный код. Интегрируемся с технологиями заказчика.</p>
+                </div>
+                
+                <div class="stage-card">
+                    <div class="stage-card-header">
+                        <img src="assets/images/copyright.png" alt="Тестирование">
+                        <h3>Тестирование</h3>
+                    </div>
+                    <p>Проводим функциональное тестирование и исправляем ошибки. Адаптируем приложение под разные разрешения телефонов.</p>
+                </div>
+                
+                <div class="stage-card">
+                    <div class="stage-card-header">
+                        <img src="assets/images/hosting.png" alt="Запуск">
+                        <h3>Запуск</h3>
+                    </div>
+                    <p>Оформляем страницу приложения и публикуем его в магазинах App Store и Google Play.</p>
+                </div>
+                
+                <div class="stage-card">
+                    <div class="stage-card-header">
+                        <img src="assets/images/mobile setting.png" alt="Поддержка">
+                        <h3>Поддержка</h3>
+                    </div>
+                    <p>Мониторим стабильность работы приложения, обновляем его под новые устройства и версии iOS и Android.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="team-block">
+        <div class="team-inner">
+            <div class="team-info">
+                <h2>Наша команда</h2>
+                <p>Moonrock - это full-cycle digital продакшн компания с собственной продуктовой аналитикой, дизайном, веб- и мобильной разработкой.</p>
+                
+                <div class="team-stats">
+                    <div>
+                        <span>28</span>
+                        <p>членов команды</p>
+                    </div>
+                    <div>
+                        <span>+100</span>
+                        <p>проектов</p>
+                    </div>
+                    <div>
+                        <span>7 лет</span>
+                        <p>в IT-сфере</p>
+                    </div>
+                </div>
+                
+                <p>Все необходимые специалисты - от дизайнера до тестировщика - в нашем штате. Мы нанимаем лучших специалистов на рынке. Это дорого, но того стоит</p>
+            </div>
+            
+            <div class="team-video">
+                <img src="assets/images/ourteamPhoto.png" alt="Наша команда">
+                <button class="play-btn">▶</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="book-offer">
+        <div class="book-offer__content">
+            <h2>Получите книгу бесплатно, оставив свои контакты</h2>
+            
+            <form class="book-offer__form">
+                <input type="text" placeholder="Номер телефона">
+                <input type="text" placeholder="Ваше полное имя">
+                <input type="email" placeholder="mail@mail.com">
+                <button type="submit">Отправить мне электронную книгу на почту</button>
+            </form>
+        </div>
+        
+        <div class="book-offer__image">
+            <img src="assets/images/книга-2.png" alt="Бесплатная книга">
+        </div>
+    </section>
+
+    <section class="faq">
+        <h2>Часто задаваемые вопросы</h2>
+        
+        <div class="faq__grid">
+            <div class="faq__column">
+                <div class="faq__item">
+                    <button class="faq__question">
+                        <span>Какова стоимость мобильного приложения?</span>
+                        <span>+</span>
+                    </button>
+                    <div class="faq__answer">
+                        <p></p>
+                    </div>
+                </div>
+                
+                <div class="faq__item">
+                    <button class="faq__question">
+                        <span>Даете ли вы гарантию на мобильное приложение?</span>
+                        <span>+</span>
+                    </button>
+                    <div class="faq__answer">
+                        <p></p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="faq__column">
+                <div class="faq__item">
+                    <button class="faq__question">
+                        <span>Сколько времени займет разработка?</span>
+                        <span>+</span>
+                    </button>
+                    <div class="faq__answer">
+                        <p></p>
+                    </div>
+                </div>
+                
+                <div class="faq__item">
+                    <button class="faq__question">
+                        <span>Я не расскажу свою идею, вы гарантируете конфиденциальность?</span>
+                        <span>+</span>
+                    </button>
+                    <div class="faq__answer">
+                        <p></p>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -272,7 +476,7 @@
 
         <p class="footer-bottom">© 2024 Практика по веб-разработке. Все права защищены.</p>
     </footer>
-
+    
     <script>
         const burger = document.querySelector('.burger');
         const mobileMenu = document.getElementById('mobileMenu');
@@ -287,7 +491,7 @@
             mobileMenu.classList.remove('show');
             burger.classList.remove('active');
         });
-
+        
         document.addEventListener('click', (e) => {
             if (!mobileMenu.contains(e.target) && !burger.contains(e.target) && mobileMenu.classList.contains('show')) {
                 mobileMenu.classList.remove('show');
@@ -300,6 +504,17 @@
             e.preventDefault();
             alert('Спасибо! Мы свяжемся с вами в ближайшее время.');
             this.reset();
+        });
+        
+        const faqQuestions = document.querySelectorAll('.faq__question');
+        faqQuestions.forEach(question => {
+            question.addEventListener('click', () => {
+                const answer = question.nextElementSibling;
+                const plusSpan = question.querySelector('span:last-child');
+                
+                answer.classList.toggle('open');
+                plusSpan.textContent = answer.classList.contains('open') ? '−' : '+';
+            });
         });
     </script>
 </body>
