@@ -1,1 +1,306 @@
-hello world from Artyom
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Веб-разработка | Главная</title>
+
+    <link rel="stylesheet" href="assets/style/fonts.css">
+    <link rel="stylesheet" href="assets/style/style.css">
+</head>
+
+<body class="main-page">
+    <header class="modern-header">
+        <div class="header-inner">
+
+            <div class="header-left">
+                <div class="burger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <span class="logo-text">ВЕБ-РАЗРАБОТКА</span>
+
+                <nav class="main-menu">
+                    <a href="index.html">Главная</a>
+                    <a href="#">Услуги</a>
+                    <a href="#">Портфолио</a>
+                    <a href="#">О проекте</a>
+                    <a href="contacts.html">Контакты</a>
+                </nav>
+            </div>
+
+            <div class="header-right">
+                <a href="tel:+78005553535" class="phone">+7 (800) 555-35-35</a>
+                <a href="mailto:morozow.one@yandex.ru" class="email">morozow.one@yandex.ru</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="close-btn" id="closeBtn">&times;</button>
+        <div class="mobile-logo">ВЕБ-РАЗРАБОТКА</div>
+        
+        <a href="index.html">Главная</a>
+        <a href="#">Услуги</a>
+        <a href="#">Портфолио</a>
+        <a href="#">О проекте</a>
+        <a href="contacts.html">Контакты</a>
+
+        <div class="mobile-bottom">
+            <div class="mobile-phone">+7 (800) 555-35-35</div>
+            <div class="mobile-email">morozow.one@yandex.ru</div>
+        </div>
+    </div>
+
+    <main class="hero">
+        <div class="hero-inner">
+
+            <div class="hero-left">
+                <h1 class="hero-title">
+                    Практика <span>веб-разработки</span> и 
+                    <span>создание сайтов</span> любой сложности
+                </h1>
+
+                <p class="hero-subtitle">
+                    Данный ресурс предназначен для освоения базовых навыков фронтенд-разработки 
+                    и демонстрации возможностей HTML, CSS и JavaScript.
+                </p>
+
+                <div class="hero-form">
+                    <h3>Оставьте контакты и мы ответим на ваши вопросы</h3>
+
+                    <form>
+                        <div class="form-row">
+                            <input type="tel" placeholder="Номер телефона" required>
+                            <input type="text" placeholder="Ваше имя" required>
+                            <button type="submit" class="btn-blue">Получить консультацию</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <div class="hero-right">
+                <div class="img-wrapper img-1">
+                    <img src="assets/images/column-left (1).webp" alt="Веб-разработка" class="phone-img">
+                </div>
+                <div class="img-wrapper img-2">
+                    <img src="assets/images/column-right.webp" alt="Программирование" class="phone-img">
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <section class="about-section">
+        <div class="container">
+            <h2>О нашем проекте</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <h3>Технические детали</h3>
+                    <p>Страница построена с использованием семантических тегов HTML5, что улучшает её структуру и доступность.</p>
+                    <img src="assets/images/online-learning.png" alt="Обучение" class="about-image">
+                </div>
+                
+                <div class="about-card">
+                    <h3>Наши цели</h3>
+                    <p>Изучать современные технологии, создавать качественные проекты.</p>
+                    <ul>
+                        <li>HTML5 и семантическая разметка</li>
+                        <li>CSS3 и современные подходы</li>
+                        <li>Адаптивный дизайн</li>
+                    </ul>
+                    <img src="assets/images/graduation-cap.png" alt="Цели" class="about-image">
+                </div>
+                
+                <div class="about-card">
+                    <h3>Планы развития</h3>
+                    <p>Добавить интерактивность, улучшить адаптивность, внедрить современные анимации.</p>
+                    <img src="assets/images/social-media.png" alt="Развитие" class="about-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="dev-cycle">
+        <div class="dev-inner">
+
+            <div class="dev-left">
+                <h2 class="dev-title">Полный цикл разработки</h2>
+                <p class="dev-subtext">Используем проверенные технологии</p>
+
+                <div class="dev-block">
+                    <h3>Веб-разработка</h3>
+                    <p>PHP / JavaScript / Node.JS / Web Socket / Socket.io / Vue.js / Nuxt / MySQL / Laravel / GO lang / Django / Python</p>
+                </div>
+
+                <div class="dev-block">
+                    <h3>Мобильная разработка</h3>
+                    <p>Swift / Kotlin / Alamofire / Firebase / CoreData / Room / Realm / Coroutine / RxJava / RxSwift / Unit Test / Navigation</p>
+                </div>
+            </div>
+
+
+            <div class="dev-right">
+                <a href="#">Разработка под iOS →</a>
+                <a href="#">Разработка под Android →</a>
+                <a href="#">Веб-разработка →</a>
+                <a href="#">UI/UX дизайн →</a>
+                <a href="#">Тестирование →</a>
+                <a href="#">Запуск проекта →</a>
+                <a href="#">IT консалтинг →</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="industries">
+        <div class="industries-inner">
+
+            <h2 class="industries-title">
+                Разработано более <span>100</span><br> решений в <span>15</span> различных отраслях
+            </h2>
+
+            <div class="industries-grid">
+
+            	<div class="ind-item">
+                    <img src="assets/images/healthy.png" alt="Медицина">
+                    Медицина и здоровье
+                </div>
+
+                <div class="ind-item">
+                    <img src="assets/images/food.png" alt="Рестораны">
+                    Рестораны, доставка еды
+                </div>
+
+                <div class="ind-item">
+                    <img src="assets/images/builder.png" alt="Строительство">
+                    Строительство
+                </div>
+
+                <div class="ind-item">
+                    <img src="assets/images/console.png" alt="Игровые проекты">
+                    Игровые проекты
+                </div>
+
+                <div class="ind-item">
+                    <img src="assets/images/graduation-cap.png" alt="Образование">
+                    Образование
+                </div>
+
+                <div class="ind-item">
+                    <img src="assets/images/car.png" alt="Авто и транспорт">
+                    Авто и транспорт
+                </div>
+
+                <div class="ind-item">
+                    <img src="assets/images/marketplace.png" alt="Маркетплейсы">
+                    Маркетплейсы
+                </div>
+
+                <div class="ind-item">
+                    <img src="assets/images/vr-goggles.png" alt="AR технологии">
+                    AR технологии
+                </div>
+
+                <div class="ind-item">
+                    <img src="assets/images/tv.png" alt="ТВ сериалы">
+                    ТВ сериалы
+                </div>
+		
+		<div class="ind-item">
+                    <img src="assets/images/social-media.png" alt="Социальные сети">
+                    Социальные сети
+                </div>
+
+                <div class="ind-item">
+                    <img src="assets/images/football.png" alt="Фитнес и спорт">
+                    Фитнес и спорт
+                </div>
+
+                <div class="ind-item">
+                    <img src="assets/images/bank.png" alt="Банки">
+                    Банковская сфера
+                </div>
+		
+                <div class="ind-item">
+                    <img src="assets/images/travel.png" alt="Стартапы">
+                    Стартапы
+                </div>
+
+                <div class="ind-item">
+                    <img src="assets/images/healthy.png" alt="Религия">
+                    Религия
+                </div>
+
+                <div class="ind-item">
+                    <img src="assets/images/online-learning.png" alt="Онлайн курсы">
+                    Онлайн курсы
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+
+    <footer class="modern-footer">
+        <div class="footer-title">ВЕБ-РАЗРАБОТКА</div>
+
+        <div class="footer-grid">
+            <div class="footer-item">
+                <div class="footer-label">Телефоны</div>
+                <div class="footer-value">+7 (800) 555-35-35</div>
+                <div class="footer-value">+7 (912) 998-68-87</div>
+            </div>
+
+            <div class="footer-item">
+                <div class="footer-label">Почта</div>
+                <div class="footer-value">morozow.one@yandex.ru</div>
+            </div>
+
+            <div class="footer-item">
+                <div class="footer-label">Адрес</div>
+                <div class="footer-value">Тюмень, ул. Республики</div>
+            </div>
+
+            <div class="footer-item">
+                <div class="footer-label">Обратная связь</div>
+                <div class="footer-value">
+                    <a href="contacts.html" class="footer-link">Написать нам</a>
+                </div>
+            </div>
+        </div>
+
+        <p class="footer-bottom">© 2024 Практика по веб-разработке. Все права защищены.</p>
+    </footer>
+
+    <script>
+        const burger = document.querySelector('.burger');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const closeBtn = document.getElementById('closeBtn');
+
+        burger.addEventListener('click', () => {
+            mobileMenu.classList.toggle('show');
+            burger.classList.toggle('active');
+        });
+
+        closeBtn.addEventListener('click', () => {
+            mobileMenu.classList.remove('show');
+            burger.classList.remove('active');
+        });
+
+        document.addEventListener('click', (e) => {
+            if (!mobileMenu.contains(e.target) && !burger.contains(e.target) && mobileMenu.classList.contains('show')) {
+                mobileMenu.classList.remove('show');
+                burger.classList.remove('active');
+            }
+        });
+
+        // Обработка формы
+        document.querySelector('.hero-form form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Спасибо! Мы свяжемся с вами в ближайшее время.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
