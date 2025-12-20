@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практика по веб-разработке | Контакты</title>
+    <link rel="stylesheet" href="assets/style/style.css">
+</head>
+<body>
+    <div class="page-wrapper">
+    
+        <!-- Шапка -->
+        <header class="site-header">
+            <div class="header-container">
+                <!-- Блок логотипа -->
+                <div class="logo-block">
+                    <img src="company-logo.png" alt="Логотип проекта" width="120">
+                </div>
+                
+                <!-- Основная навигация -->
+                <nav class="main-nav" aria-label="Основное меню">
+                    <ul class="nav-menu">
+                        <li class="nav-item"><a href="index.html" class="nav-link">На главную</a></li>
+                        <li class="nav-item"><a href="contacts.html" class="nav-link current">Контакты</a></li>
+                    </ul>
+                </nav>
+                
+                <!-- Навигация: хлебные крошки -->
+                <nav class="breadcrumbs-nav" aria-label="Хлебные крошки">
+                    <a href="index.html">Главная</a>
+                    <span>→</span>
+                    <span>Контакты</span>
+                </nav>
+            </div>
+        </header>
+        
+        <hr class="section-divider">
+
+        <!-- Основное содержимое -->
+        <main class="main-content">
+            
+            <!-- Заголовочная секция -->
+            <section class="page-title-section">
+                <h1 class="page-main-title">Contact Us</h1>
+                <p class="page-description">Пишите нам.</p>
+            </section>
+            
+            <hr class="section-divider">
+
+            <!-- Секция с изображением офиса -->
+            <section class="office-image-section">
+                <h2 class="section-heading">Наш офис</h2>
+                <div class="office-image-container">
+                    <img src="office-image.jpg" alt="Наш офис" width="350" class="office-photo">
+                    <p class="image-description">Фотография нашего офисного помещения</p>
+                </div>
+            </section>
+            
+            <hr class="section-divider">
+
+            <!-- Контактная информация -->
+            <div class="contact-info-grid">
+                
+                <!-- Адрес -->
+                <section class="address-section">
+                    <h3 class="info-heading">Address</h3>
+                    <p class="info-text">Тюмень, ул. Республики</p>
+                    
+                    <!-- Дополнительная информация -->
+                    <article class="additional-info">
+                        <h4 class="sub-heading">Как добраться:</h4>
+                        <ul class="directions-list">
+                            <li class="direction-item">От метро: 10 минут пешком</li>
+                            <li class="direction-item">Парковка: есть на территории</li>
+                        </ul>
+                    </article>
+                </section>
+                
+                <hr class="inner-divider">
+                
+                <!-- Телефоны -->
+                <section class="phone-section">
+                    <h3 class="info-heading">Phone</h3>
+                    <ul class="phone-list">
+                        <li class="phone-item">+7 (912) 998-68-87</li>
+                        <li class="phone-item">+7 (800) 555-35-35</li>
+                    </ul>
+                    
+                    <!-- График работы -->
+                    <div class="schedule-block">
+                        <h4 class="sub-heading">График работы:</h4>
+                        <ul class="schedule-list">
+                            <li>Пн-Пт: 9:00-18:00</li>
+                            <li>Сб: 10:00-16:00</li>
+                        </ul>
+                    </div>
+                </section>
+                
+                <hr class="inner-divider">
+                
+                <!-- Онлайн сервисы -->
+                <section class="online-services-section">
+                    <h3 class="info-heading">Online service</h3>
+                    <ul class="services-list">
+                        <li class="service-item">
+                            <a href="https://www.example-site.ru" class="service-link">www.example-site.ru</a>
+                        </li>
+                        <li class="service-item">
+                            <a href="mailto:morozow.one@yandex.ru" class="service-link">morozow.one@yandex.ru</a>
+                        </li>
+                    </ul>
+                    
+                    <!-- Дополнительные ссылки -->
+                    <article class="social-links">
+                        <h4 class="sub-heading">Мы в соцсетях:</h4>
+                        <ul class="social-list">
+                            <li><a href="#" class="social-link">Telegram</a></li>
+                            <li><a href="#" class="social-link">VK</a></li>
+                        </ul>
+                    </article>
+                </section>
+            </div>
+            
+            <hr class="section-divider">
+
+            <!-- Форма обратной связи -->
+            <section class="contact-form-section">
+                <h2 class="form-section-heading">Send us message</h2>
+                
+                <!-- Форма -->
+                <form class="contact-form bg-form">
+                    <div class="form-fields-container">
+                        
+                        <!-- Поле имени -->
+                        <div class="form-field-group">
+                            <label class="field-label">Full Name</label>
+                            <input type="text" class="form-input-field" placeholder="Ваше имя">
+                        </div>
+                        
+                        <!-- Поле email -->
+                        <div class="form-field-group">
+                            <label class="field-label">Email</label>
+                            <input type="email" class="form-input-field" placeholder="email@example.com">
+                        </div>
+                        
+                        <!-- Текстовое поле сообщения -->
+                        <div class="form-field-group">
+                            <label class="field-label">Message</label>
+                            <textarea class="form-textarea-field" placeholder="Ваше сообщение" rows="4"></textarea>
+                        </div>
+                        
+                        <!-- Кнопка отправки -->
+                        <div class="form-submit-container">
+                            <button type="submit" class="submit-form-button">submit</button>
+                        </div>
+                    </div>
+                </form>
+            </section>
+            
+        </main>
+        
+        <hr class="section-divider">
+
+        <!-- Подвал -->
+        <footer class="site-footer">
+            <div class="footer-container">
+                
+                <!-- Контактная информация -->
+                <section class="footer-contact-section">
+                    <h3 class="footer-heading">Обратная связь</h3>
+                    <p class="footer-text">Готовы ответить на ваши вопросы.</p>
+                </section>
+                
+                <hr class="footer-divider">
+                
+                <!-- Контактные данные -->
+                <address class="footer-contact-details">
+                    <ul class="contact-list">
+                        <li class="contact-item">Техподдержка пользователей</li>
+                        <li class="contact-item">Тел: +7 (800) 555-35-35</li>
+                        <li class="contact-item">Почта: morozow.one@yandex.ru</li>
+                    </ul>
+                </address>
+                
+                <hr class="footer-divider">
+                
+                <!-- Копирайт -->
+                <div class="copyright-section">
+                    <p class="copyright-text">Все права защищены.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

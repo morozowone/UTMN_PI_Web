@@ -1,1 +1,143 @@
-hello world from Artyom
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практика по веб-разработке</title>
+    <link rel="stylesheet" href="assets/style/style.css">
+</head>
+<body>
+    <!-- Контейнер страницы -->
+    <div class="page-wrapper">
+    
+        <!-- Шапка сайта -->
+        <header class="site-header">
+            <div class="header-container">
+                <!-- Блок логотипа -->
+                <div class="logo-block">
+                    <img src="company-logo.png" alt="Логотип проекта" width="120">
+                </div>
+                
+                <!-- Навигация: хлебные крошки -->
+                <nav class="breadcrumbs-nav" aria-label="Хлебные крошки">
+                    <a href="index.html">Главная</a>
+                    <span>→</span>
+                    <span>Текущая страница</span>
+                </nav>
+                
+                <!-- Основная навигация -->
+                <nav class="main-nav" aria-label="Основное меню">
+                    <ul class="nav-menu">
+                        <li class="nav-item"><a href="index.html" class="nav-link">На главную</a></li>
+                        <li class="nav-item"><a href="contacts.html" class="nav-link">Наши контакты</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        
+        <hr class="section-divider">
+
+        <!-- Основное содержимое -->
+        <main class="main-content">
+            
+            <!-- Секция заголовка -->
+            <section class="title-section">
+                <h1 class="page-title">Практика веб-разработки</h1>
+                <p class="page-intro">Данный ресурс предназначен для освоения базовых навыков фронтенд-разработки и демонстрации возможностей HTML и CSS.</p>
+            </section>
+            
+            <hr class="section-divider">
+
+            <!-- Секция "О проекте" -->
+            <section class="about-section">
+                <h2 class="section-heading">О проекте</h2>
+                
+                <!-- Подсекция -->
+                <article class="about-subsection">
+                    <h3 class="subsection-heading">Технические детали реализации</h3>
+                    <p class="subsection-text">Страница построена с использованием семантических тегов HTML5, что улучшает её структуру и доступность для пользователей и поисковых систем.</p>
+                    
+                    <!-- Список технологий -->
+                    <div class="tech-list-container">
+                        <h4 class="list-title">Используемые технологии:</h4>
+                        <ul class="tech-list">
+                            <li class="tech-item">HTML5 и семантическая разметка</li>
+                            <li class="tech-item">CSS3 и современные подходы</li>
+                            <li class="tech-item">Адаптивный дизайн</li>
+                            <li class="tech-item">Доступность (accessibility)</li>
+                        </ul>
+                    </div>
+                </article>
+                
+                <hr class="inner-divider">
+                
+                <!-- Подсекция целей -->
+                <article class="goals-subsection">
+                    <h3 class="subsection-heading">Наши цели</h3>
+                    <p class="subsection-text">Изучать, создавать, развиваться.</p>
+                    
+                    <!-- Изображение-иллюстрация -->
+                    <div class="image-block">
+                        <img src="assets/images/goals-image.jpg" alt="Цели проекта" class="content-image">
+                        <p class="image-caption">Иллюстрация целей проекта</p>
+                    </div>
+                </article>
+            </section>
+            
+            <hr class="section-divider">
+
+            <!-- Секция планов -->
+            <section class="plans-section">
+                <h2 class="section-heading">Планы развития</h2>
+                <p class="section-text">Добавить стили, интерактивность и адаптивность.</p>
+                
+                <!-- Форма для предложений -->
+                <div class="suggestions-form">
+                    <h3 class="form-title">Предложите улучшения</h3>
+                    <form class="feedback-form">
+                        <div class="form-group">
+                            <label for="suggestion" class="form-label">Ваше предложение:</label>
+                            <textarea id="suggestion" class="form-input" rows="3" placeholder="Что бы вы улучшили на сайте?"></textarea>
+                        </div>
+                        <button type="submit" class="submit-button">Отправить</button>
+                    </form>
+                </div>
+            </section>
+            
+        </main>
+        
+        <hr class="section-divider">
+
+        <!-- Подвал сайта -->
+        <footer class="site-footer">
+            <div class="footer-container">
+                
+                <!-- Контактная информация -->
+                <section class="contact-info-section">
+                    <h3 class="footer-heading">Обратная связь</h3>
+                    <p class="footer-text">Мы готовы ответить на ваши вопросы.</p>
+                </section>
+                
+                <hr class="footer-divider">
+                
+                <!-- Контактные данные -->
+                <address class="contact-details">
+                    <h4 class="contact-heading">Контактная информация:</h4>
+                    <ul class="contact-list">
+                        <li class="contact-item">Служба поддержки пользователей</li>
+                        <li class="contact-item">Телефон: +7 (800) 555-35-35</li>
+                        <li class="contact-item">Электронная почта: morozow.one@yandex.ru</li>
+                    </ul>
+                </address>
+                
+                <hr class="footer-divider">
+                
+                <!-- Копирайт -->
+                <div class="copyright-section">
+                    <p class="copyright-text">Все права защищены</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
