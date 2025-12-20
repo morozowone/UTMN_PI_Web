@@ -1,0 +1,262 @@
+/* Подключение шрифтов */
+@import url('fonts.css');
+
+/* Общие стили */
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: #333;
+    background-color: #fafafa;
+}
+
+/* Контейнер для контента */
+.content-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Параграфы */
+.text-block {
+    font-size: 16px;
+    line-height: 26px;
+    color: #1F3F68;
+    margin: 0 0 18px 0;
+}
+
+/* Заголовок первого уровня */
+.primary-title {
+    font-size: 64px;
+    color: #1F3F68;
+    margin: 35px 0 25px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+}
+
+/* Заголовок второго уровня */
+.secondary-title {
+    font-weight: 500;
+    font-size: 44px;
+    text-align: center;
+    color: #1F3F68;
+    margin: 30px 0 20px;
+}
+
+/* Заголовок третьего уровня */
+.section-title {
+    font-size: 36px;
+    text-align: center;
+    color: #1F3F68;
+    margin: 25px 0 18px;
+    font-weight: 500;
+}
+
+/* Заголовок четвёртого уровня */
+.subsection-title {
+    font-size: 20px;
+    line-height: 30px;
+    color: #1F3F68;
+    margin: 18px 0 12px;
+    font-weight: 500;
+}
+
+/* Поля ввода формы */
+.form-input {
+    border: 1px solid #356EAD;
+    box-sizing: border-box;
+    border-radius: 10px;
+    opacity: 0.4;
+    padding: 14px 18px;
+    width: 100%;
+    max-width: 420px;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    margin: 8px 0;
+    transition: all 0.25s ease;
+}
+
+.form-input:focus {
+    opacity: 0.8;
+    outline: none;
+    border-color: #2A5A9C;
+    box-shadow: 0 0 0 3px rgba(53, 110, 173, 0.1);
+}
+
+/* Кнопка отправки */
+.action-button {
+    background: #5A98D0;
+    box-shadow: 5px 20px 50px rgba(16, 112, 177, 0.2);
+    border-radius: 10px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 26px;
+    text-align: center;
+    color: #FFFFFF;
+    text-transform: uppercase;
+    padding: 14px 35px;
+    border: none;
+    cursor: pointer;
+    display: inline-block;
+    transition: all 0.3s ease;
+    letter-spacing: 0.5px;
+}
+
+.action-button:hover {
+    background: #4A88C0;
+    transform: translateY(-2px);
+    box-shadow: 5px 15px 40px rgba(16, 112, 177, 0.3);
+}
+
+.action-button:active {
+    transform: translateY(0);
+}
+
+/* Форма с фоновым изображением */
+.bg-form {
+    background-image: url('../images/form-background.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 30px;
+    border-radius: 12px;
+    margin: 25px 0;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Навигация "хлебные крошки" */
+.breadcrumb-nav {
+    padding: 12px 0;
+    margin-bottom: 20px;
+    font-size: 15px;
+    color: #666;
+}
+
+.breadcrumb-nav a {
+    color: #356EAD;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.breadcrumb-nav a:hover {
+    color: #1F3F68;
+    text-decoration: underline;
+}
+
+.breadcrumb-nav span {
+    margin: 0 8px;
+    color: #999;
+}
+
+/* Шапка сайта */
+.site-header {
+    padding: 22px 0;
+    border-bottom: 1px solid #eaeaea;
+    margin-bottom: 35px;
+    background-color: white;
+}
+
+.site-header img {
+    vertical-align: middle;
+    margin-right: 35px;
+}
+
+.main-nav ul {
+    display: inline-block;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.main-nav ul li {
+    display: inline-block;
+    margin-right: 25px;
+}
+
+.main-nav ul li a {
+    text-decoration: none;
+    color: #356EAD;
+    font-weight: 500;
+    font-size: 16px;
+    padding: 5px 0;
+    position: relative;
+}
+
+.main-nav ul li a:hover {
+    color: #1F3F68;
+}
+
+.main-nav ul li a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #356EAD;
+    transition: width 0.3s;
+}
+
+.main-nav ul li a:hover::after {
+    width: 100%;
+}
+
+/* Подвал сайта */
+.site-footer {
+    background-color: #f0f4f8;
+    padding: 35px 0;
+    margin-top: 50px;
+    border-top: 1px solid #e0e6ed;
+}
+
+.site-footer address ul {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0;
+}
+
+.site-footer address li {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+/* Разделительная линия */
+.divider-line {
+    border: none;
+    height: 1px;
+    background-color: #dce1e8;
+    margin: 30px 0;
+}
+
+/* Изображения */
+.content-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin: 15px 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Списки */
+.info-list {
+    padding-left: 22px;
+    margin: 15px 0;
+}
+
+.info-list li {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+/* Форма */
+.contact-form {
+    margin: 25px 0;
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #1F3F68;
+}
