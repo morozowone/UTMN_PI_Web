@@ -1,0 +1,50 @@
+.tree-node {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.tree-node__header {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  cursor: pointer;
+}
+
+.tree-node__toggle {
+  width: 1.5em;
+  display: flex;
+  justify-content: center;
+}
+
+.tree-node__icon {
+  width: 1.2em;
+  height: 1.2em;
+}
+
+.tree-node__toggle-icon {
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.tree-node__name {
+  display: inline-block;
+  padding-left: 0.5em;
+}
+
+.tree-node__children {
+  padding-left: 1.5em;
+  display: none;
+}
+
+.tree-node_expanded > .tree-node__children {
+  display: block;
+}
+
+.tree-node_expanded > .tree-node__header .tree-node__toggle-icon {
+  transform: rotate(180deg);
+}
+
+.tree-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
