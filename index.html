@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Конструктор Пиццы</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Ваша идеальная пицца</h1>
+        <select id="pizzaType">
+            <option value="">-- Основа --</option>
+            <option value="Маргарита">Маргарита</option>
+            <option value="Пепперони">Пепперони</option>
+            <option value="Баварская">Баварская</option>
+        </select>
+
+        <select id="size">
+            <option value="">-- Размер --</option>
+            <option value="Большая">Большая</option>
+            <option value="Маленькая">Маленькая</option>
+        </select>
+
+        <div id="toppingsDiv">
+            <label><input type="checkbox" value="сливочная моцарелла"> Сливочная моцарелла</label><br />
+            <label><input type="checkbox" value="сырный борт"> Сырный борт</label><br />
+            <label><input type="checkbox" value="чедер"> Чедер</label><br />
+            <label><input type="checkbox" value="пармезан"> Пармезан</label>
+        </div>
+
+        <button id="calculateBtn">Собрать пиццу</button>
+        <div id="result"></div>
+    </div>
+    <script src="pizza.js"></script>
+</body>
+</html>
