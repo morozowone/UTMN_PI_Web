@@ -1,18 +1,53 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Document</title>
-    <link rel="stylesheet" href="/src/assets/styles/style.css">
+    <title>Конструктор пиццы</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="test" style="color: blue">
-    test
-</div>
+    <div class="main-container">
+        <div class="left-panel">
+            <div class="pizza-card" data-value="Пепперони">
+                <img src="assets/img/Пепперони_Пицца.avif">
+                <p>Пепперони</p>
+            </div>
+            <div class="pizza-card" data-value="Маргарита">
+                <img src="assets/img/Маргарита_Пицца.avif">
+                <p>Маргарита</p>
+            </div>
+            <div class="pizza-card" data-value="Баварская">
+                <img src="assets/img/Баварская_Пицца.avif">
+                <p>Баварская</p>
+            </div>
+        </div>
 
-<script src="index.js"></script>
+        <div class="right-panel">
+            <h3>Выберите размер</h3>
+            <div class="size-group">
+                <button class="size-btn" data-value="Маленькая">Маленькая</button>
+                <button class="size-btn" data-value="Большая">Большая</button>
+            </div>
+
+            <h3>Добавить по вкусу</h3>
+            <div class="topping-group">
+                <div class="topping-card" data-value="сырный борт">
+                    <img src="assets/img/Сырный_Борт.png">
+                    <span>Сырный борт<br>189₽</span>
+                </div>
+                <div class="topping-card" data-value="моцарелла">
+                    <img src="assets/img/Моцарелла.png">
+                    <span>Моцарелла<br>99₽</span>
+                </div>
+                <div class="topping-card" data-value="чедер">
+                    <img src="assets/img/Чеддер.png">
+                    <span>Чедер<br>99₽</span>
+                </div>
+            </div>
+
+            <button id="calculateBtn" class="order-btn">Добавить в корзину за 0₽ (0 кКал)</button>
+        </div>
+    </div>
+    <script src="pizza.js"></script>
 </body>
 </html>
