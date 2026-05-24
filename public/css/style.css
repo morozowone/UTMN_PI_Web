@@ -1,0 +1,61 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: sans-serif;
+    font-size: 16px;
+    padding: 1.5rem;
+    color: #222;
+}
+
+/* Базовый узел */
+.node {
+    margin: 2px 0;
+}
+
+/* Строка узла (иконка + текст) */
+.node__row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 2px 0;
+}
+
+/* Иконка папки */
+.node__icon {
+    width: 2em;
+    height: auto;
+    flex-shrink: 0;
+}
+
+/* Стрелка раскрытия */
+.node__toggle {
+    width: 1em;
+    height: 1em;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    flex-shrink: 0;
+}
+
+/* Название */
+.node__label {
+    line-height: 1.4;
+}
+
+/* Дочерние узлы */
+.node__children {
+    padding-left: 1.6em;
+    display: none;
+}
+
+/* Раскрытое состояние */
+.node--open > .node__children {
+    display: block;
+}
+
+.node--open > .node__row .node__toggle {
+    transform: rotate(180deg);
+}
