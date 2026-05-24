@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Задачи — SkillBase</title>
+    <link rel="stylesheet" href="./src/assets/styles/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo"><a href="/index.html">🚀 SkillBase</a></div>
+        <nav class="nav">
+            <a href="/user.html">Профиль</a>
+            <a href="/logout.html">Выйти</a>
+        </nav>
+    </header>
+    <main class="main container">
+        <h1>Мои задачи</h1>
+        <div class="todo-form">
+            <input type="text" id="todo-input" class="todo-input" placeholder="Новая задача..." />
+            <button id="todo-submit" class="button">Добавить</button>
+        </div>
+        <ul id="todo-list" class="todo-list"></ul>
+    </main>
+    <script src="src/pages/todos.js" type="module"></script>
+</body>
+</html>

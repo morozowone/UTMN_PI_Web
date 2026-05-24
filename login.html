@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Вход в SkillBase</title>
+    <link rel="stylesheet" href="./src/assets/styles/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo"><a href="/index.html">🚀 SkillBase</a></div>
+    </header>
+    <main class="main auth-page">
+        <form id="login-form" class="auth-form">
+            <h2>Вход</h2>
+            <div class="text-field">
+                <input type="text" class="text-field__input" name="email" placeholder="Email" required>
+            </div>
+            <div class="text-field">
+                <input type="password" class="text-field__input" name="password" placeholder="Пароль" required>
+            </div>
+            <button type="submit" class="button">Войти</button>
+        </form>
+    </main>
+    <script src="src/pages/login.js" type="module"></script>
+</body>
+</html>
